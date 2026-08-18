@@ -210,8 +210,7 @@ MovieLens 100K
 ## Future Improvements
 
 * Hybrid recommendation engine
-* Personalized recommendation weighting
-* Movie similarity explorer
+* Personalized recommendation weighing
 * User feedback integration
 * Recommendation evaluation metrics
 * Content-based filtering
