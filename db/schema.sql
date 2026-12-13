@@ -54,15 +54,3 @@ CREATE TABLE ratings (
         REFERENCES movies(movie_id)
 );
 
--- PERFORMANCE INDEXES
-CREATE INDEX idx_ratings_user
-ON ratings(user_id);
-
-CREATE INDEX idx_ratings_movie
-ON ratings(movie_id);
-
-CREATE INDEX idx_movie_genres_movie
-ON movie_genres(movie_id);
-
-CREATE INDEX idx_movie_genres_genre
-ON movie_genres(genre_id);
